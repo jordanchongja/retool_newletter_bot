@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+*.xlsx
+*.pdf
+*.pyc
+.DS_Store
+.env
+venv/
+*.bin
+*.sh
